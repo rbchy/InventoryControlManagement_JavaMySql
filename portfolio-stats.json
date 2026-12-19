@@ -1,0 +1,8 @@
+{
+  "name": "InventoryControlManagement_JavaMySql",
+  "tests": 33,
+  "result": "33 / 33",
+  "passed": 33,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
